@@ -31,7 +31,7 @@ Linux TUI / CLI драйвер и утилита управления для м�
 ## Установка
 
 ```bash
-git clone <URL_РЕПОЗИТОРИЯ>
+git clone https://github.com/metthhxx/boom68-tui.git
 cd boom68-ctl
 chmod +x install.sh
 ./install.sh
